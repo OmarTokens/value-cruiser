@@ -1,6 +1,6 @@
 # The main account system
 
-From Dec 1 2026 this repo records how the main account is run. The Value Cruiser model portfolio that lived here ran from Oct 5 to Nov 27 2026 and is closed (see the last entry in [LIVE.md](../LIVE.md)). Everything here is shown in percent. No dollar amounts or account names are published.
+From Dec 1 2026 this repo records how the main account is run. The Value Cruiser model portfolio that lived here started Oct 5 2026, was last scored on Oct 30 2026 and is closed (see the last entry in [LIVE.md](../LIVE.md)). Everything here is shown in percent. No dollar amounts or account names are published.
 
 ## What replaced what
 
