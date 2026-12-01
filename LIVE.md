@@ -39,6 +39,8 @@ A live, public experiment: can a calm Claude agent keep up with the market with 
 
 *Newest first.*
 
+**Dec 1, 2026 · model closed.** The Value Cruiser model portfolio stops here. Its last scored week is week 4 (Oct 30, 2026): −1.1% since start against the S&P 500's −1.8%, with a smaller worst drop. Four weeks is too short to say the rules worked or failed, so no verdict is claimed. The model ran beside a real account without steering it, and that gap is the reason for closing it. The repo now records the real account's plan and weekly notes in [system/](system/README.md), in % only. The tables above are kept as they were.
+
 **Oct 30, 2026 · week 4.** A quiet week until a broad sell-off on Friday (S&P 500 −1.8% on the day, Nasdaq-100 −3.5%). For the week, Value Cruiser fell 0.8% against the S&P 500's 0.6%, its first week behind since week 1; the Nasdaq-100 lost 2.0% and Bitcoin 5.7%. Gold was the main core drag (−3.0%), with VTI (−0.4%) and international (−0.2%) only slightly lower, while the T-bill and AAA ballast inched up.
  The value sleeve gave back some of its October gains: CRM −7.8% and ADBE −5.2%, with ACN +3.6% doing the holding. The sleeve is now about 11.2% of the model. No trades; every core part stayed inside its band. Now −1.1% since start vs the S&P's −1.8%, with a smaller worst drop (−1.5% vs −2.9%), and within the expected range for week 4 (−2.8% to +4.5%). The next value screen runs Friday Nov 6.
 
