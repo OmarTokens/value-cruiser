@@ -2,6 +2,8 @@
 
 A calm Claude agent for long-term money: a fixed five-fund core does the steady work, a small value sleeve hunts for bargains. A **model portfolio** follows the rules in public, **% only**. About 4–10 trades a year, and **you place every one yourself**.
 
+> **Dec 1, 2026: this repo is changing jobs.** The Value Cruiser model portfolio is closed (final entry in [LIVE.md](LIVE.md)). From here the repo is the written record of one real long-term account: the plan, the reason for each holding, and a short weekly note, in **% only**. Start at [system/](system/README.md). The Friday release is paused.
+
 **Get the Friday update:** Watch → Custom → **Releases** · [Full weekly log](LIVE.md) · [Fast sibling: Twin Turbo →](https://github.com/OmarTokens/twin-turbo-trader)
 
 ![Value Cruiser live scoreboard](live/scoreboard.svg)
